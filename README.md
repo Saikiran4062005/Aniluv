@@ -13,14 +13,18 @@ I built Aniluv to improve my frontend development skills by creating a modern an
 
 ## ✨ Features
 
-* 🔍 Search anime by title
-* ⭐ Browse trending and top-rated anime
-* 📖 View detailed anime information
-* 🎨 Responsive modern UI
-* 🌙 Clean and interactive design
-* ⚡ Fast performance with Vite
-* 📱 Mobile-friendly layout
-
+- 🔍 Real-time anime search
+- 🎬 Featured anime carousel
+- ⭐ Top Rated anime rankings
+- 🔥 Currently Airing anime
+- 📖 Detailed anime information
+- ▶ Embedded YouTube trailers
+- 📺 Streaming platform links (Crunchyroll, Netflix, Hulu, Funimation)
+- 📚 Episode and season listings
+- 💡 Related anime recommendations
+- 🌙 Dark mode support
+- 📱 Fully responsive design
+- ⚡ Fast loading with Vite
 ---
 
 ## 🛠 Tech Stack
